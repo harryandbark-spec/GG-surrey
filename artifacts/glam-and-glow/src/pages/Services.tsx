@@ -48,23 +48,23 @@ export default function Services() {
   ];
 
   return (
-    <div className="min-h-screen bg-[var(--ivory)] text-[var(--charcoal)] pt-24">
+    <div className="min-h-screen bg-[var(--off-white)] text-[var(--near-black)] pt-24">
       {/* Header Section */}
-      <section className="py-[60px] md:py-[80px] px-[52px] max-[768px]:px-[22px] bg-[var(--ivory-deep)] text-center relative overflow-hidden border-b border-[var(--gold-rule)]">
+      <section className="py-[60px] md:py-[80px] px-[52px] max-[768px]:px-[22px] bg-[var(--blush-cream)] text-center relative overflow-hidden border-b border-[rgba(201,168,124,0.2)]">
         <div className="max-w-[1140px] mx-auto relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <p className="inline-flex items-center gap-[12px] text-[0.63rem] tracking-[0.26em] uppercase text-[var(--gold)] mb-[18px]">
-              <span className="block w-[22px] h-[1px] bg-[var(--gold)]"></span>
+            <p className="inline-flex items-center gap-[12px] text-[0.63rem] tracking-[0.26em] uppercase text-[var(--champagne)] mb-[18px]">
+              <span className="block w-[22px] h-[1px] bg-[var(--champagne)]"></span>
               Glam & Glow Offerings
             </p>
             <h1 className="font-serif text-[clamp(2.5rem,5vw,3.75rem)] font-light leading-[1.05] mb-6">
-              Signature <em className="text-[var(--gold)]">Services</em>
+              Signature <em className="text-[var(--champagne)]">Services</em>
             </h1>
-            <p className="text-[0.95rem] text-[var(--brown-mid)] max-w-[490px] mx-auto font-light leading-[1.95]">
+            <p className="text-[0.95rem] text-[var(--muted-gray)] max-w-[490px] mx-auto font-light leading-[1.95]">
               Every appointment is a personalized experience. Step into a warm, inviting space and let me take care of the details while you prepare to celebrate.
             </p>
           </motion.div>
@@ -84,31 +84,31 @@ export default function Services() {
               className={`grid grid-cols-[1fr_2fr] gap-[48px] md:gap-[64px] max-[768px]:grid-cols-1 ${index % 2 === 1 ? "md:grid-cols-[2fr_1fr]" : ""}`}
             >
               {/* Decorative Number / Graphic block */}
-              <div className={`bg-[var(--ivory-card)] border border-[var(--gold-rule)] p-[32px] flex flex-col items-center justify-center relative min-h-[300px] overflow-hidden group hover:border-[var(--gold)] transition-colors duration-400 ${index % 2 === 1 ? "md:order-2" : ""}`}>
-                <div className="absolute top-0 w-full h-[3px] bg-[var(--gold)] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
-                <div className="font-serif text-[8rem] text-[var(--gold)] opacity-[0.08] absolute -right-4 -bottom-8 leading-none">
+              <div className={`bg-[var(--off-white)] border border-[rgba(201,168,124,0.2)] p-[32px] flex flex-col items-center justify-center relative min-h-[300px] overflow-hidden group hover:border-[var(--champagne)] transition-colors duration-400 ${index % 2 === 1 ? "md:order-2" : ""}`}>
+                <div className="absolute top-0 w-full h-[3px] bg-[var(--champagne)] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                <div className="font-serif text-[8rem] text-[var(--champagne)] opacity-[0.08] absolute -right-4 -bottom-8 leading-none">
                   0{index + 1}
                 </div>
-                <h3 className="font-serif text-[2rem] text-center z-10 relative mb-[12px] text-[var(--charcoal)]">{service.title}</h3>
-                <span className="text-[var(--gold-dark)] font-sans text-[0.62rem] tracking-[0.22em] uppercase text-center relative z-10">
+                <h3 className="font-serif text-[2rem] text-center z-10 relative mb-[12px] text-[var(--near-black)]">{service.title}</h3>
+                <span className="text-[var(--champagne)] font-sans text-[0.62rem] tracking-[0.22em] uppercase text-center relative z-10">
                   {service.subtitle}
                 </span>
               </div>
 
               {/* Content Block */}
               <div className={`flex flex-col justify-center ${index % 2 === 1 ? "md:order-1" : ""}`}>
-                <p className="text-[var(--brown-mid)] text-[0.96rem] leading-[1.95] mb-[32px]">
+                <p className="text-[var(--muted-gray)] text-[0.96rem] leading-[1.95] mb-[32px]">
                   {service.description}
                 </p>
 
-                <div className="bg-[var(--ivory-card)] p-[24px] border border-[var(--gold-rule)]/50">
-                  <h4 className="font-serif text-[1.25rem] text-[var(--charcoal)] mb-[16px] flex items-center gap-[8px]">
-                    <span className="text-[var(--gold)] text-[0.75rem]">&#10022;</span> What&apos;s Included
+                <div className="bg-[var(--off-white)] p-[24px] border border-[rgba(201,168,124,0.2)]/50">
+                  <h4 className="font-serif text-[1.25rem] text-[var(--near-black)] mb-[16px] flex items-center gap-[8px]">
+                    <span className="text-[var(--champagne)] text-[0.75rem]">&#10022;</span> What&apos;s Included
                   </h4>
                   <ul className="grid grid-cols-2 gap-y-[12px] gap-x-[24px] max-[768px]:grid-cols-1">
                     {service.includes.map((item, i) => (
-                      <li key={i} className="text-[0.8rem] text-[var(--brown-mid)] flex items-start gap-[8px]">
-                        <span className="text-[var(--gold-dark)] mt-[2px] opacity-60 text-[8px]">&#9632;</span>
+                      <li key={i} className="text-[0.8rem] text-[var(--muted-gray)] flex items-start gap-[8px]">
+                        <span className="text-[var(--champagne)] mt-[2px] opacity-60 text-[8px]">&#9632;</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -118,7 +118,7 @@ export default function Services() {
                 <div className="mt-[32px]">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-[8px] px-[38px] py-[14px] bg-[var(--charcoal)] text-[var(--ivory)] text-[0.63rem] tracking-[0.2em] uppercase hover:bg-[var(--gold)] transition-colors duration-300"
+                    className="inline-flex items-center gap-[8px] px-[38px] py-[14px] bg-[var(--near-black)] text-[var(--off-white)] text-[0.63rem] tracking-[0.2em] uppercase hover:bg-[var(--champagne)] transition-colors duration-300"
                     data-testid={`link-book-${service.id}`}
                   >
                     Inquire to Book <span className="text-sm">&rarr;</span>
@@ -131,23 +131,23 @@ export default function Services() {
       </section>
 
       {/* Add-ons Section */}
-      <section className="py-[80px] px-[52px] max-[768px]:py-[60px] max-[768px]:px-[22px] bg-[var(--ivory-deep)] border-t border-[var(--gold-rule)]">
+      <section className="py-[80px] px-[52px] max-[768px]:py-[60px] max-[768px]:px-[22px] bg-[var(--blush-cream)] border-t border-[rgba(201,168,124,0.2)]">
         <div className="max-w-[1140px] mx-auto text-center">
-          <h2 className="font-serif text-[clamp(2rem,3vw,2.5rem)] font-light text-[var(--charcoal)] mb-[32px]">
-            Additional <em className="text-[var(--gold-dark)]">Enhancements</em>
+          <h2 className="font-serif text-[clamp(2rem,3vw,2.5rem)] font-light text-[var(--near-black)] mb-[32px]">
+            Additional <em className="text-[var(--champagne)]">Enhancements</em>
           </h2>
           <div className="flex flex-wrap justify-center gap-[14px]">
-            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-[16px] px-[32px]">
-              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brown-mid)]">Bridal & Event Trials</span>
+            <div className="bg-[var(--off-white)] border border-[rgba(201,168,124,0.2)] py-[16px] px-[32px]">
+              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--muted-gray)]">Bridal & Event Trials</span>
             </div>
-            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-[16px] px-[32px]">
-              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brown-mid)]">Lash Application</span>
+            <div className="bg-[var(--off-white)] border border-[rgba(201,168,124,0.2)] py-[16px] px-[32px]">
+              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--muted-gray)]">Lash Application</span>
             </div>
-            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-[16px] px-[32px]">
-              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brown-mid)]">Early Morning Styling</span>
+            <div className="bg-[var(--off-white)] border border-[rgba(201,168,124,0.2)] py-[16px] px-[32px]">
+              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--muted-gray)]">Early Morning Styling</span>
             </div>
           </div>
-          <p className="mt-[32px] text-[var(--brown-mid)] text-[0.78rem] italic">
+          <p className="mt-[32px] text-[var(--muted-gray)] text-[0.78rem] italic">
             * All add-ons are available upon request. Please mention your requirements in your inquiry.
           </p>
         </div>

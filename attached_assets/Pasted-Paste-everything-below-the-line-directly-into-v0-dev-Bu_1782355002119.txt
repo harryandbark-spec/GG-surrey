@@ -1,0 +1,186 @@
+Paste everything below the line directly into v0.dev
+
+
+Build a full-viewport hero section for a luxury South Asian makeup artist brand called Glam & Glow by Kiran, based in Abbotsford, BC. This is a single React component using Tailwind CSS.
+
+
+Visual direction
+
+The feel is clean, modern, and minimal — with a warm soft glam undercurrent. Think high-end beauty editorial: a lot of white space, restrained use of warm blush and champagne tones, sharp typography. It should look like a beauty brand that costs more than it does. Not template. Not cluttered. Nothing generic.
+
+
+Layout
+
+Split layout on desktop: left side is the text/CTA column (45% width), right side is a full-height image panel (55% width). On mobile, stack vertically — image on top as a tall portrait crop, text block below.
+
+The left column should be vertically centered with generous padding (min 80px horizontal).
+
+The right image panel should be edge-to-edge — no border-radius, no padding, image fills the entire right half from top to bottom. Use object-fit: cover with a subtle warm overlay (5–10% opacity champagne/rose tint using a pseudo-element).
+
+
+Color palette
+
+Use only these values — no other colors:
+
+
+#FAFAF8 — off-white background (left column bg)
+#C9A87C — champagne gold (accent, used sparingly — CTA button only)
+#1A1A1A — near-black (headline text)
+#6B6B6B — muted warm gray (subtext, tagline)
+#F5EDE4 — blush cream (hover state, subtle tag background)
+rgba(201, 168, 124, 0.08) — barely-there warm tint over the image
+
+
+
+Typography
+
+Import these from Google Fonts:
+
+
+Cormorant Garamond — Italic 400 weight — used only for the main headline
+DM Sans — 300, 400, 500 weights — used for everything else
+
+
+Type scale:
+
+
+Headline: Cormorant Garamond Italic, 72px desktop / 44px mobile, color #1A1A1A, line-height 1.1, letter-spacing -0.02em
+Tagline / subheading: DM Sans 300, 16px, color #6B6B6B, letter-spacing 0.12em, uppercase
+Body text: DM Sans 400, 15px, color #6B6B6B, line-height 1.7
+Button text: DM Sans 500, 13px, letter-spacing 0.1em, uppercase
+
+
+
+Left column content (exact text)
+
+Small uppercase label at the very top (before the headline):
+
+Bridal · Editorial · Special Events
+
+Style: DM Sans 300, 12px, #6B6B6B, letter-spacing 0.18em, uppercase. Preceded by a 24px champagne gold horizontal rule (1px, 32px wide, #C9A87C).
+
+Main headline (two lines, line break between them):
+
+Where every look
+tells your story.
+
+Style: Cormorant Garamond Italic. The word "story" should be in #C9A87C (champagne gold), rest in #1A1A1A.
+
+Short description line below:
+
+Luxury makeup artistry for South Asian brides and events — Fraser Valley & beyond.
+
+Style: DM Sans 300, 15px, #6B6B6B. Max width 340px.
+
+
+CTA block
+
+Two buttons stacked vertically with 12px gap, max-width 260px:
+
+Primary button — WhatsApp:
+
+
+Background: #C9A87C
+Text: #FFFFFF, "Book via WhatsApp", DM Sans 500, 13px, uppercase, letter-spacing 0.1em
+Padding: 16px 32px
+Border-radius: 2px (very subtle, almost square)
+On hover: background darkens to #B8956A, smooth 200ms transition
+Links to: https://wa.me/16041234567 (placeholder — they'll swap the number)
+Add a small WhatsApp icon (lucide MessageCircle or similar) to the left of the text, 16px
+
+
+Secondary button — Call:
+
+
+Background: transparent
+Border: 1px solid #C9A87C
+Text: #C9A87C, "Call Kiran", DM Sans 500, 13px, uppercase, letter-spacing 0.1em
+Padding: 14px 32px
+Border-radius: 2px
+On hover: background #F5EDE4, smooth 200ms transition
+Links to: tel:+16041234567 (placeholder)
+
+
+Below the buttons, add a small social proof line:
+
+✦  Trusted by 200+ brides across the Fraser Valley
+
+Style: DM Sans 300, 12px, #6B6B6B. The ✦ in #C9A87C.
+
+
+Right image panel
+
+Use a placeholder via https://placehold.co/900x1100/f0e8df/c9a87c?text=Kiran as the src until a real photo is swapped in.
+
+Add alt="Glam & Glow by Kiran — luxury makeup artist".
+
+The image panel should use position: relative with the image as object-fit: cover, object-position: center top so faces are never cropped.
+
+No border-radius on the image panel. It bleeds to the edge of the viewport on the right.
+
+
+Minimal nav above the hero
+
+Floating minimal nav pinned to the top of the viewport (sticky). Transparent background — shows the off-white left or image behind it depending on scroll.
+
+Left side: wordmark Glam & Glow by Kiran in Cormorant Garamond Italic, 18px, #1A1A1A.
+
+Right side (desktop only): two ghost nav links — Gallery and Services — DM Sans 400, 13px, #6B6B6B, letter-spacing 0.08em. On hover: color transitions to #1A1A1A.
+
+On mobile: just the wordmark. No hamburger menu needed for this component.
+
+Padding: 24px 48px desktop, 20px 24px mobile.
+
+
+Animation
+
+On page load, animate the left column content in with a staggered fade-up:
+
+
+The small label fades up first (0ms delay)
+The headline fades up next (150ms delay)
+The body text fades up (300ms delay)
+The CTA buttons fade up together (450ms delay)
+The social proof line fades up last (550ms delay)
+
+
+Each element: opacity: 0 → 1, translateY: 12px → 0, duration 600ms, ease-out.
+
+The image panel fades in from opacity: 0 with a 200ms delay, no translate.
+
+Use useEffect + CSS transitions or Framer Motion if available in v0.
+
+
+Component structure
+
+<HeroSection>
+  <Nav />
+  <HeroLayout>
+    <LeftColumn>
+      <Label />
+      <Headline />
+      <Description />
+      <CTABlock>
+        <WhatsAppButton />
+        <CallButton />
+      </CTABlock>
+      <SocialProofLine />
+    </LeftColumn>
+    <RightImagePanel />
+  </HeroLayout>
+</HeroSection>
+
+Export the component as default. No external dependencies beyond Tailwind + React. If using Framer Motion, that's fine.
+
+
+Do not include
+
+
+No footers
+No extra sections below the hero
+No dark mode
+No carousel or slider
+No background patterns or textures
+No gradient backgrounds
+No border-radius on the image panel
+No emojis in the UI (the ✦ character is a Unicode symbol, not an emoji)

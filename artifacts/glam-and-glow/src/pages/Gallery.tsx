@@ -36,7 +36,7 @@ export default function Gallery() {
     : images.filter(img => img.category === activeTab);
 
   return (
-    <div className="min-h-screen bg-[var(--ivory)] text-[var(--charcoal)] pt-24 pb-20 px-4">
+    <div className="min-h-screen bg-[var(--off-white)] text-[var(--near-black)] pt-24 pb-20 px-4">
       <div className="container mx-auto max-w-6xl">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -44,11 +44,11 @@ export default function Gallery() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <span className="font-sans text-xs tracking-[0.2em] uppercase text-[var(--gold-dark)] mb-4 block">
+          <span className="font-sans text-xs tracking-[0.2em] uppercase text-[var(--champagne)] mb-4 block">
             Portfolio
           </span>
           <h1 className="font-serif text-5xl md:text-7xl mb-8">
-            The <span className="italic text-[var(--gold)]">Gallery</span>
+            The <span className="italic text-[var(--champagne)]">Gallery</span>
           </h1>
 
           {/* Tabs */}
@@ -60,8 +60,8 @@ export default function Gallery() {
                 data-testid={`button-filter-${tab.toLowerCase()}`}
                 className={`px-6 py-2 text-xs md:text-sm tracking-widest uppercase transition-colors duration-300 border ${
                   activeTab === tab 
-                    ? "bg-[var(--gold)] text-white border-[var(--gold)]" 
-                    : "bg-[var(--ivory-card)] text-[var(--brown-mid)] border-[var(--gold-rule)] hover:border-[var(--gold)]"
+                    ? "bg-[var(--champagne)] text-white border-[var(--champagne)]" 
+                    : "bg-[var(--off-white)] text-[var(--muted-gray)] border-[rgba(201,168,124,0.2)] hover:border-[var(--champagne)]"
                 }`}
               >
                 {tab}
@@ -84,7 +84,7 @@ export default function Gallery() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.5 }}
-                className="break-inside-avoid relative group overflow-hidden border border-[var(--gold-rule)] bg-[var(--ivory-card)]"
+                className="break-inside-avoid relative group overflow-hidden border border-[rgba(201,168,124,0.2)] bg-[var(--off-white)]"
               >
                 <img 
                   src={img.src} 
@@ -92,8 +92,8 @@ export default function Gallery() {
                   className="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[var(--charcoal)]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                  <span className="text-[var(--ivory)] font-sans text-xs tracking-widest uppercase">
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--near-black)]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                  <span className="text-[var(--off-white)] font-sans text-xs tracking-widest uppercase">
                     {img.alt}
                   </span>
                 </div>
@@ -102,13 +102,13 @@ export default function Gallery() {
           </AnimatePresence>
         </motion.div>
 
-        <div className="mt-20 text-center border-t border-[var(--gold-rule)] pt-16">
-          <p className="font-serif text-2xl text-[var(--charcoal)] mb-6">Want to see more?</p>
+        <div className="mt-20 text-center border-t border-[rgba(201,168,124,0.2)] pt-16">
+          <p className="font-serif text-2xl text-[var(--near-black)] mb-6">Want to see more?</p>
           <a 
             href="https://www.instagram.com/glamandglow_bykiran/" 
             target="_blank" 
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-8 py-4 border border-[var(--gold)] text-[var(--charcoal)] text-sm tracking-widest uppercase hover:bg-[var(--gold)] hover:text-white transition-colors"
+            className="inline-flex items-center gap-3 px-8 py-4 border border-[var(--champagne)] text-[var(--near-black)] text-sm tracking-widest uppercase hover:bg-[var(--champagne)] hover:text-white transition-colors"
             data-testid="link-gallery-instagram"
           >
             Follow on Instagram
