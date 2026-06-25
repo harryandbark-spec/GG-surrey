@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "2b4C6LC1kRiBSQg0LEEg2"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/bridal-eyes-1.png"
+type = "image"
+title = "South Asian bridal eye makeup"
+
+[[generated]]
+id = "dxMVXTBYCeXmbcg1ZJMEH"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/bridal-full-1.png"
+type = "image"
+title = "South Asian full bridal glam"
+
+[[generated]]
+id = "WQGkN8xSoEoc63I6VwUdJ"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/events-mehndi-1.png"
+type = "image"
+title = "Mehndi night makeup look"
+
+[[generated]]
+id = "qhrF_qDuFAtUplxW0E1Dn"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/events-jaggo-1.png"
+type = "image"
+title = "Jaggo celebration hair makeup"
+
+[[generated]]
+id = "u08dOUOaa4sW907QBlevG"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/party-soft-1.png"
+type = "image"
+title = "Soft glam party look"
+
+[[generated]]
+id = "jlpY6tV0-q-QREPh1Junv"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/bridal-detail-1.png"
+type = "image"
+title = "Bridal jewelry and makeup detail"
+
+[[generated]]
+id = "I0s5jcnSqZGT-yggC9S20"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/bridal-full-2.png"
+type = "image"
+title = "South Asian bridal portrait"
+
+[[generated]]
+id = "5rv3iEdr4qxVqVQuDAeXZ"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/bridal-eyes-2.png"
+type = "image"
+title = "South Asian bridal eye look"
+
+[[generated]]
+id = "vK0nra0ZnE5WSw3sDOBbB"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/events-mehndi-2.png"
+type = "image"
+title = "Mehndi night celebration"
+
+[[generated]]
+id = "7eMPbFhGDOS1Bw6QhyPgF"
+uri = "file://artifacts/glam-and-glow/src/assets/gallery/party-glam-1.png"
+type = "image"
+title = "Party glam makeup"
