@@ -6,11 +6,12 @@ export function FloatingWhatsApp() {
       href="https://wa.me/17788910082"
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-lg hover:scale-110 transition-transform duration-300 group"
+      className="fixed bottom-[28px] right-[28px] z-[999] flex items-center justify-center w-[56px] h-[56px] bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#1ebc5a] hover:-translate-y-[3px] transition-all duration-300 group"
       data-testid="link-floating-whatsapp"
+      aria-label="Chat on WhatsApp"
     >
-      <div className="absolute inset-0 rounded-full border-2 border-[#25D366] animate-ping opacity-75 group-hover:hidden"></div>
-      <SiWhatsapp size={28} />
+      <div className="absolute inset-0 rounded-full bg-[#25D366] z-[-1] animate-wa-pulse"></div>
+      <SiWhatsapp size={27} className="relative z-[1]" />
     </a>
   );
 }

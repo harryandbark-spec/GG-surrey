@@ -50,20 +50,21 @@ export default function Services() {
   return (
     <div className="min-h-screen bg-[var(--ivory)] text-[var(--charcoal)] pt-24">
       {/* Header Section */}
-      <section className="py-16 md:py-24 px-4 bg-[var(--ivory-deep)] text-center relative overflow-hidden">
-        <div className="container mx-auto max-w-4xl relative z-10">
-          <motion.div 
+      <section className="py-[60px] md:py-[80px] px-[52px] max-[768px]:px-[22px] bg-[var(--ivory-deep)] text-center relative overflow-hidden border-b border-[var(--gold-rule)]">
+        <div className="max-w-[1140px] mx-auto relative z-10">
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="font-sans text-xs tracking-[0.2em] uppercase text-[var(--gold-dark)] mb-4 block">
+            <p className="inline-flex items-center gap-[12px] text-[0.63rem] tracking-[0.26em] uppercase text-[var(--gold)] mb-[18px]">
+              <span className="block w-[22px] h-[1px] bg-[var(--gold)]"></span>
               Glam & Glow Offerings
-            </span>
-            <h1 className="font-serif text-5xl md:text-7xl mb-6">
-              Signature <span className="italic text-[var(--gold)]">Services</span>
+            </p>
+            <h1 className="font-serif text-[clamp(2.5rem,5vw,3.75rem)] font-light leading-[1.05] mb-6">
+              Signature <em className="text-[var(--gold)]">Services</em>
             </h1>
-            <p className="text-lg text-[var(--brown-mid)] max-w-2xl mx-auto font-light leading-relaxed">
+            <p className="text-[0.95rem] text-[var(--brown-mid)] max-w-[490px] mx-auto font-light leading-[1.95]">
               Every appointment is a personalized experience. Step into a warm, inviting space and let me take care of the details while you prepare to celebrate.
             </p>
           </motion.div>
@@ -71,56 +72,56 @@ export default function Services() {
       </section>
 
       {/* Services List */}
-      <section className="py-20 px-4">
-        <div className="container mx-auto max-w-5xl flex flex-col gap-16 md:gap-24">
+      <section className="py-[80px] px-[52px] max-[768px]:py-[60px] max-[768px]:px-[22px]">
+        <div className="max-w-[1140px] mx-auto flex flex-col gap-[80px] md:gap-[96px]">
           {services.map((service, index) => (
-            <motion.div 
+            <motion.div
               key={service.id}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.8 }}
-              className={`flex flex-col md:flex-row gap-8 md:gap-16 ${index % 2 === 1 ? "md:flex-row-reverse" : ""}`}
+              className={`grid grid-cols-[1fr_2fr] gap-[48px] md:gap-[64px] max-[768px]:grid-cols-1 ${index % 2 === 1 ? "md:grid-cols-[2fr_1fr]" : ""}`}
             >
               {/* Decorative Number / Graphic block */}
-              <div className="md:w-1/3 flex-shrink-0 bg-[var(--ivory-card)] border border-[var(--gold-rule)] p-8 flex flex-col items-center justify-center relative min-h-[300px] overflow-hidden group">
-                <div className="absolute top-0 w-full h-1 bg-[var(--gold)] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
-                <div className="font-serif text-8xl text-[var(--gold)] opacity-10 absolute -right-4 -bottom-8">
+              <div className={`bg-[var(--ivory-card)] border border-[var(--gold-rule)] p-[32px] flex flex-col items-center justify-center relative min-h-[300px] overflow-hidden group hover:border-[var(--gold)] transition-colors duration-400 ${index % 2 === 1 ? "md:order-2" : ""}`}>
+                <div className="absolute top-0 w-full h-[3px] bg-[var(--gold)] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                <div className="font-serif text-[8rem] text-[var(--gold)] opacity-[0.08] absolute -right-4 -bottom-8 leading-none">
                   0{index + 1}
                 </div>
-                <h3 className="font-serif text-3xl text-center z-10 relative mb-4 text-[var(--charcoal)]">{service.title}</h3>
-                <span className="text-[var(--gold-dark)] font-sans text-xs tracking-widest uppercase text-center relative z-10">
+                <h3 className="font-serif text-[2rem] text-center z-10 relative mb-[12px] text-[var(--charcoal)]">{service.title}</h3>
+                <span className="text-[var(--gold-dark)] font-sans text-[0.62rem] tracking-[0.22em] uppercase text-center relative z-10">
                   {service.subtitle}
                 </span>
               </div>
 
               {/* Content Block */}
-              <div className="md:w-2/3 flex flex-col justify-center">
-                <p className="text-[var(--brown-mid)] text-lg leading-relaxed mb-8">
+              <div className={`flex flex-col justify-center ${index % 2 === 1 ? "md:order-1" : ""}`}>
+                <p className="text-[var(--brown-mid)] text-[0.96rem] leading-[1.95] mb-[32px]">
                   {service.description}
                 </p>
-                
-                <div className="bg-[var(--ivory-card)] p-6 border border-[var(--gold-rule)]/50">
-                  <h4 className="font-serif text-xl text-[var(--charcoal)] mb-4 flex items-center gap-2">
-                    <span className="text-[var(--gold)] text-xs">✦</span> What's Included
+
+                <div className="bg-[var(--ivory-card)] p-[24px] border border-[var(--gold-rule)]/50">
+                  <h4 className="font-serif text-[1.25rem] text-[var(--charcoal)] mb-[16px] flex items-center gap-[8px]">
+                    <span className="text-[var(--gold)] text-[0.75rem]">&#10022;</span> What&apos;s Included
                   </h4>
-                  <ul className="grid sm:grid-cols-2 gap-y-3 gap-x-6">
+                  <ul className="grid grid-cols-2 gap-y-[12px] gap-x-[24px] max-[768px]:grid-cols-1">
                     {service.includes.map((item, i) => (
-                      <li key={i} className="text-sm text-[var(--brown-mid)] flex items-start gap-2">
-                        <span className="text-[var(--gold-dark)] mt-1 opacity-60 text-[10px]">■</span>
+                      <li key={i} className="text-[0.8rem] text-[var(--brown-mid)] flex items-start gap-[8px]">
+                        <span className="text-[var(--gold-dark)] mt-[2px] opacity-60 text-[8px]">&#9632;</span>
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                
-                <div className="mt-8">
-                  <Link 
-                    href="/contact" 
-                    className="inline-block px-8 py-3 bg-[var(--charcoal)] text-[var(--ivory)] text-xs tracking-widest uppercase hover:bg-[var(--gold)] transition-colors"
+
+                <div className="mt-[32px]">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-[8px] px-[38px] py-[14px] bg-[var(--charcoal)] text-[var(--ivory)] text-[0.63rem] tracking-[0.2em] uppercase hover:bg-[var(--gold)] transition-colors duration-300"
                     data-testid={`link-book-${service.id}`}
                   >
-                    Inquire to Book
+                    Inquire to Book <span className="text-sm">&rarr;</span>
                   </Link>
                 </div>
               </div>
@@ -130,21 +131,23 @@ export default function Services() {
       </section>
 
       {/* Add-ons Section */}
-      <section className="py-20 px-4 bg-[var(--ivory-deep)] border-t border-[var(--gold-rule)]">
-        <div className="container mx-auto max-w-4xl text-center">
-          <h2 className="font-serif text-3xl md:text-4xl text-[var(--charcoal)] mb-8">Additional <span className="italic text-[var(--gold-dark)]">Enhancements</span></h2>
-          <div className="flex flex-wrap justify-center gap-6">
-            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-4 px-8 rounded-sm">
-              <span className="font-sans text-sm tracking-widest uppercase text-[var(--brown-mid)]">Bridal & Event Trials</span>
+      <section className="py-[80px] px-[52px] max-[768px]:py-[60px] max-[768px]:px-[22px] bg-[var(--ivory-deep)] border-t border-[var(--gold-rule)]">
+        <div className="max-w-[1140px] mx-auto text-center">
+          <h2 className="font-serif text-[clamp(2rem,3vw,2.5rem)] font-light text-[var(--charcoal)] mb-[32px]">
+            Additional <em className="text-[var(--gold-dark)]">Enhancements</em>
+          </h2>
+          <div className="flex flex-wrap justify-center gap-[14px]">
+            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-[16px] px-[32px]">
+              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brown-mid)]">Bridal & Event Trials</span>
             </div>
-            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-4 px-8 rounded-sm">
-              <span className="font-sans text-sm tracking-widest uppercase text-[var(--brown-mid)]">Lash Application</span>
+            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-[16px] px-[32px]">
+              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brown-mid)]">Lash Application</span>
             </div>
-            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-4 px-8 rounded-sm">
-              <span className="font-sans text-sm tracking-widest uppercase text-[var(--brown-mid)]">Early Morning Styling</span>
+            <div className="bg-[var(--ivory-card)] border border-[var(--gold-rule)] py-[16px] px-[32px]">
+              <span className="font-sans text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brown-mid)]">Early Morning Styling</span>
             </div>
           </div>
-          <p className="mt-8 text-[var(--brown-mid)] text-sm italic">
+          <p className="mt-[32px] text-[var(--brown-mid)] text-[0.78rem] italic">
             * All add-ons are available upon request. Please mention your requirements in your inquiry.
           </p>
         </div>
